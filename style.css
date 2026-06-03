@@ -1,0 +1,66 @@
+.hero-image {
+    background-image: url("https://png.pngtree.com/background/20230519/original/pngtree-dark-stormy-road-in-the-countryside-picture-image_2654578.jpg");
+    height: 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding:100px;
+    }
+.hero-image>div{
+    width: 800px;
+}
+.hero-image>div>div{
+    text-decoration: solid; 
+    text-shadow: 100px;
+}
+body {
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.agro{
+    
+    margin-bottom: 20px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+label {
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #3e8e41;
+}
